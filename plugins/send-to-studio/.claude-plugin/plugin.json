@@ -1,0 +1,12 @@
+{
+  "name": "send-to-studio",
+  "displayName": "Send to Studio",
+  "version": "1.0.0",
+  "description": "Turns your chats, docs and connected tools into a brief for Studio. Say \"Send this to Studio\" in any chat.",
+  "author": {
+    "name": "Ohm Labs",
+    "url": "https://withstudio.ai"
+  },
+  "homepage": "https://withstudio.ai",
+  "repository": "https://github.com/ohmlabsai/studio-plugins"
+}

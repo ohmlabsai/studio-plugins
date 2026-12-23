@@ -1,0 +1,16 @@
+{
+  "name": "studio-plugins",
+  "owner": {
+    "name": "Ohm Labs",
+    "url": "https://withstudio.ai"
+  },
+  "description": "Plugins for using Studio with Claude.",
+  "plugins": [
+    {
+      "name": "send-to-studio",
+      "displayName": "Send to Studio",
+      "source": "./plugins/send-to-studio",
+      "description": "Turns your chats, docs and connected tools into a brief for Studio. Say \"Send this to Studio\" in any chat."
+    }
+  ]
+}
